@@ -7,7 +7,7 @@
 
 <br>
 
-<h1> Dirk/Alex/Kin names</h1>
+<h1> dirk/other names listed </h1>
 
 <br><br>
 
