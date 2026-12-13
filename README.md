@@ -7,7 +7,7 @@
 
 <br>
 
-<h1> dirk/other names listed </h1>
+<h1> dirk - alex - tord </h1>
 
 <br><br>
 
@@ -20,12 +20,11 @@
 <img src="https://64.media.tumblr.com/d0dd972b85c15af63e1ee6017c1e94b2/f3b8d642ef55d151-40/s1280x1920/ffe57cc440f727a12b0acd33c3ed3fc3f2d1473c.pnj" width="100%">
 
 <p>
-basic stuff <b></b><br>
+hi <b></b><br>
 </p>
 
 <p>
-hihi im dirk. or alex, whatever you wanna call me just nothin too feminine okay?
-  i am 14, i am agender. use he/they on me or else you will be slaughtered
+hi im dirk. 14 yrs (08/08) obv i am a minor. do not friend req me unless we have talked before. anyone is welcome to cuddle and hide i love it anyways i hate you
   
 </p>
 
