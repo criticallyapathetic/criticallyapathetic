@@ -25,7 +25,7 @@ basic stuff <b></b><br>
 
 <p>
 hihi im dirk. or alex, whatever you wanna call me just nothin too feminine okay?
-  i am 14, i am agender and almondromantic + abrosexual. use he/they on me or else you will be slaughtered
+  i am 14, i am agender. use he/they on me or else you will be slaughtered
   
 </p>
 
